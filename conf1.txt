@@ -3,3 +3,4 @@ router ospf 10
 router bgp 200 
 
 adding mpls
+adding mpls2
